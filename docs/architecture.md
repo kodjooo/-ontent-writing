@@ -97,6 +97,11 @@
   - `prompts/brief_system.txt`
   - `prompts/revision_user_template.txt`
 - Загрузка промптов выполняется через `load_prompt_set(...)`.
+- Для каждой площадки есть свой каталог промптов (`prompts/vk`, `prompts/dzen`, `prompts/habr`,
+  `prompts/pikabu`, `prompts/setka`), путь задаётся в `SHEETS_CONFIG`.
+- Промпты Сетки (`prompts/setka/`) построены на анализе 222 опубликованных постов —
+  правила и их обоснование описаны в `docs/setka-content-rules.md`. Менять их нужно вместе
+  с этим документом: writer и moderator содержат согласованные между собой стоп-листы.
 
 ## 8. Пайплайн изображений
 Файлы:
